@@ -6,3 +6,9 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# AI Studio artifacts (large binary files — do not commit)
+.aistudio/
+
+# Large generated assets
+public/assets/aistudio/
